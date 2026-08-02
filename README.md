@@ -39,5 +39,32 @@ A real-time computer vision application that detects a blue-colored object throu
 
 Clone the repository:
 
-```bash
+`bash
 git clone https://github.com/Daman-01/python-color-detection.git
+
+
+## Installation and Usage
+
+Move into the project folder:
+
+``bash
+cd python-color-detection:
+
+Install the required libraries:
+pip install opencv -python numpy
+
+Run the application:
+python paint.py
+
+Learning Outcomes
+Python programming
+Computer vision fundamentals
+OpenCV image processing
+HSV color detection
+Contour detection
+Real-time object tracking
+Webcam integration
+NumPy array operations
+Author
+
+Daman Kumar
